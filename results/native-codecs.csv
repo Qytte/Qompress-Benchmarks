@@ -1,0 +1,11 @@
+compressor,input_bytes,compressed_bytes,reduction_pct,encode_mib_s,decode_mib_s,exact_restore_pct
+Zstandard 3,469116,143081,69.50,164.6,252.2,100
+Zstandard 19,469116,135819,71.05,3.9,250.9,100
+Brotli,469116,126459,73.04,63.1,607.9,100
+LZ4,469116,207564,55.75,1509.2,5921.0,100
+zlib,469116,136953,70.81,136.6,497.9,100
+gzip,469116,138153,70.55,138.1,515.2,100
+Snappy,469116,203561,56.61,1887.7,1981.4,100
+Zstandard 3 + Qstream dictionary,469116,66634,85.80,98.4,267.3,100
+Zstandard 19 + Qstream dictionary,469116,53775,88.54,1.0,273.0,100
+zlib + Qstream dictionary,469116,67037,85.71,59.5,304.3,100

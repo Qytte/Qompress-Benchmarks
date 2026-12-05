@@ -1,0 +1,183 @@
+{
+ "runs": [
+  {
+   "codec": "zstd",
+   "bytes": 469116,
+   "compressed": 143081,
+   "reduction": 69.5,
+   "encodeMBs": 164.6,
+   "decodeMBs": 252.2,
+   "exact": 100,
+   "nodeDecoded": "0/0"
+  },
+  {
+   "codec": "zstd19",
+   "bytes": 469116,
+   "compressed": 135819,
+   "reduction": 71.05,
+   "encodeMBs": 3.9,
+   "decodeMBs": 250.9,
+   "exact": 100,
+   "nodeDecoded": "0/0"
+  },
+  {
+   "codec": "brotli",
+   "bytes": 469116,
+   "compressed": 126459,
+   "reduction": 73.04,
+   "encodeMBs": 63.1,
+   "decodeMBs": 607.9,
+   "exact": 100,
+   "nodeDecoded": "0/0"
+  },
+  {
+   "codec": "lz4",
+   "bytes": 469116,
+   "compressed": 207564,
+   "reduction": 55.75,
+   "encodeMBs": 1509.2,
+   "decodeMBs": 5921.0,
+   "exact": 100,
+   "nodeDecoded": "0/0"
+  },
+  {
+   "codec": "zlib",
+   "bytes": 469116,
+   "compressed": 136953,
+   "reduction": 70.81,
+   "encodeMBs": 136.6,
+   "decodeMBs": 497.9,
+   "exact": 100,
+   "nodeDecoded": "0/0"
+  },
+  {
+   "codec": "gzip",
+   "bytes": 469116,
+   "compressed": 138153,
+   "reduction": 70.55,
+   "encodeMBs": 138.1,
+   "decodeMBs": 515.2,
+   "exact": 100,
+   "nodeDecoded": "0/0"
+  },
+  {
+   "codec": "snappy",
+   "bytes": 469116,
+   "compressed": 203561,
+   "reduction": 56.61,
+   "encodeMBs": 1887.7,
+   "decodeMBs": 1981.4,
+   "exact": 100,
+   "nodeDecoded": "0/0"
+  },
+  {
+   "codec": "zstd-dict",
+   "bytes": 469116,
+   "compressed": 66634,
+   "reduction": 85.8,
+   "encodeMBs": 98.4,
+   "decodeMBs": 267.3,
+   "exact": 100,
+   "nodeDecoded": "0/0"
+  },
+  {
+   "codec": "zstd19-dict",
+   "bytes": 469116,
+   "compressed": 53775,
+   "reduction": 88.54,
+   "encodeMBs": 1.0,
+   "decodeMBs": 273.0,
+   "exact": 100,
+   "nodeDecoded": "0/0"
+  },
+  {
+   "codec": "zlib-dict",
+   "bytes": 469116,
+   "compressed": 67037,
+   "reduction": 85.71,
+   "encodeMBs": 59.5,
+   "decodeMBs": 304.3,
+   "exact": 100,
+   "nodeDecoded": "0/0"
+  }
+ ],
+ "failures": 0,
+ "qstream": {
+  "suite": "100 cloud-event JSON test files (469,116 bytes), profile and QSwift profile trained on 80 disjoint files",
+  "runs": [
+   {
+    "codec": "zstd",
+    "nativeBytes": 69434,
+    "nodeBytes": 69434,
+    "byteIdentical": "100/100",
+    "nativeRestoredNode": "100/100",
+    "nodeRestoredNative": "100/100"
+   },
+   {
+    "codec": "brotli",
+    "nativeBytes": 89555,
+    "nodeBytes": 89555,
+    "byteIdentical": "100/100",
+    "nativeRestoredNode": "100/100",
+    "nodeRestoredNative": "100/100"
+   },
+   {
+    "codec": "lz4",
+    "nativeBytes": 133246,
+    "nodeBytes": 133546,
+    "byteIdentical": "0/100",
+    "nativeRestoredNode": "100/100",
+    "nodeRestoredNative": "100/100"
+   },
+   {
+    "codec": "zlib",
+    "nativeBytes": 69837,
+    "nodeBytes": 69837,
+    "byteIdentical": "100/100",
+    "nativeRestoredNode": "100/100",
+    "nodeRestoredNative": "100/100"
+   },
+   {
+    "codec": "gzip",
+    "nativeBytes": 95041,
+    "nodeBytes": 95041,
+    "byteIdentical": "100/100",
+    "nativeRestoredNode": "100/100",
+    "nodeRestoredNative": "100/100"
+   },
+   {
+    "codec": "snappy",
+    "nativeBytes": 132379,
+    "nodeBytes": 132996,
+    "byteIdentical": "3/100",
+    "nativeRestoredNode": "100/100",
+    "nodeRestoredNative": "100/100"
+   },
+   {
+    "codec": "qswift-flash",
+    "nativeBytes": 128172,
+    "nodeBytes": 128172,
+    "byteIdentical": "100/100",
+    "nativeRestoredNode": "100/100",
+    "nodeRestoredNative": "100/100"
+   },
+   {
+    "codec": "qswift-turbo",
+    "nativeBytes": 61565,
+    "nodeBytes": 61565,
+    "byteIdentical": "100/100",
+    "nativeRestoredNode": "100/100",
+    "nodeRestoredNative": "100/100"
+   },
+   {
+    "codec": "qswift-maximus",
+    "nativeBytes": 48569,
+    "nodeBytes": 48569,
+    "byteIdentical": "100/100",
+    "nativeRestoredNode": "100/100",
+    "nodeRestoredNative": "100/100"
+   }
+  ],
+  "failures": 0
+ }
+}

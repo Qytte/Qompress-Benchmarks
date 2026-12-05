@@ -1,0 +1,8 @@
+compressor,files,input_bytes,plain_bytes,with_qstream_bytes,plain_reduction_pct,with_qstream_reduction_pct,smaller_per_file_pct,verified
+Zstandard 19,100,469116,135819,56575,71.05,87.94,58.35,true
+Zstandard 3,100,469116,143081,69434,69.50,85.20,51.47,true
+zlib 6,100,469116,136953,69837,70.81,85.11,49.01,true
+Brotli 5,100,469116,126459,89555,73.04,80.91,29.18,true
+gzip 6,100,469116,138153,95041,70.55,79.74,31.21,true
+LZ4,100,469116,209196,133546,55.41,71.53,36.16,true
+Snappy,100,469116,203377,132996,56.65,71.65,34.61,true
