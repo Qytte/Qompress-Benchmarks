@@ -1,4 +1,4 @@
-# Qompress Benchmarks — Six Standard Compressors, One SDK
+# Qompress Benchmarks - Six Standard Compressors, One SDK
 
 Measured, reproducible benchmarks for **Qompress**, Qytte's single interface to the six most widely used standard compressors:
 **Zstandard, Brotli, LZ4, zlib, gzip and Snappy**. Output is each compressor's own standard format, so every file opens with ordinary tools.
@@ -6,11 +6,11 @@ Website: [qytte.com/qompress](https://qytte.com/qompress)
 
 | What you get | Measured result |
 |---|---|
-| **One SDK for six compressors** — native C (`qompress.h`) and Node | Same call for every compressor; switch with one option |
+| **One SDK for six compressors** - native C (`qompress.h`) and Node | Same call for every compressor; switch with one option |
 | **Standard output** | Zstandard, Brotli, zlib and gzip bytes identical between the native C SDK and Node |
-| **Exact restore** | 10 native runs, **0 failures** — every file restored byte-for-byte |
+| **Exact restore** | 10 native runs, **0 failures** - every file restored byte-for-byte |
 | **Cross-platform files** | **900 of 900** native-made files restored in Node and **900 of 900** Node-made files restored natively |
-| **QStream dictionaries built in** | Zstandard 19 goes from **71.05% to 88.54%** reduction on cloud events — **60.41% smaller output** |
+| **QStream dictionaries built in** | Zstandard 19 goes from **71.05% to 88.54%** reduction on cloud events - **60.41% smaller output** |
 
 ---
 
@@ -41,7 +41,7 @@ In total **143 test files and about 317 MB** of data, each compressed by every Q
 
 ---
 
-## Complete results — 30-file reference set
+## Complete results - 30-file reference set
 
 | Compressor | Output | Reduction | Encode MiB/s | Restore MiB/s | Encode peak RAM |
 |---|---:|---:|---:|---:|---:|
@@ -53,7 +53,7 @@ In total **143 test files and about 317 MB** of data, each compressed by every Q
 | LZ4 | 2.20 MB | 55.36% | 789.1 | 3,509 | 8.1 MiB |
 | Snappy | 2.32 MB | 52.91% | 778.9 | 1,072 | 8.5 MiB |
 
-## Complete results — Silesia corpus
+## Complete results - Silesia corpus
 
 | Compressor | Output | Reduction | Encode MiB/s | Restore MiB/s | Encode peak RAM |
 |---|---:|---:|---:|---:|---:|
@@ -65,7 +65,7 @@ In total **143 test files and about 317 MB** of data, each compressed by every Q
 | LZ4 | 100.88 MB | 52.40% | 550.6 | 1,973 | 102.6 MiB |
 | Snappy | 101.35 MB | 52.18% | 549.1 | 824 | 110.7 MiB |
 
-## Complete results — ClickBench hits (100 MB)
+## Complete results - ClickBench hits (100 MB)
 
 | Compressor | Output | Reduction | Encode MiB/s | Restore MiB/s | Encode peak RAM |
 |---|---:|---:|---:|---:|---:|
@@ -81,7 +81,7 @@ These rows are the official libraries Qompress uses, measured natively with the 
 
 ---
 
-## Native C SDK — cloud events (469,116 bytes, 100 files)
+## Native C SDK - cloud events (469,116 bytes, 100 files)
 
 | Compressor | Output | Reduction | Encode MiB/s | Restore MiB/s | Exact restore |
 |---|---:|---:|---:|---:|---:|
